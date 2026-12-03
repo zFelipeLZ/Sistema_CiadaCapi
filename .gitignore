@@ -6,6 +6,9 @@ database.db
 database.db-shm
 database.db-wal
 
+# Backups do banco (gerados em runtime pelo server.js, não versionados)
+backups/
+
 # Variáveis de ambiente
 .env
 .env.local
@@ -17,3 +20,6 @@ npm-debug.log*
 # Sistema operacional
 .DS_Store
 Thumbs.db
+
+# Build do app desktop (Electron) — regenerável via `npm run electron:build`
+dist-electron/
